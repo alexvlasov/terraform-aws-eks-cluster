@@ -6,6 +6,10 @@
 # terraform-aws-eks-cluster [![Codefresh Build Status](https://g.codefresh.io/api/badges/pipeline/cloudposse/terraform-modules%2Fterraform-aws-eks-cluster?type=cf-1)](https://g.codefresh.io/public/accounts/cloudposse/pipelines/5d8cd583941e46a098d3992d) [![Latest Release](https://img.shields.io/github/release/cloudposse/terraform-aws-eks-cluster.svg)](https://github.com/cloudposse/terraform-aws-eks-cluster/releases/latest) [![Slack Community](https://slack.cloudposse.com/badge.svg)](https://slack.cloudposse.com)
 
 
+> **Historical reference fork.** This is `alexvlasov`'s fork of [Cloud Posse's terraform-aws-eks-cluster](https://github.com/cloudposse/terraform-aws-eks-cluster). The module and documentation originate from Cloud Posse and its contributors; this fork is not an independently authored EKS module.
+>
+> The documentation below describes the historical version preserved here. For current releases and usage guidance, consult the upstream project.
+
 Terraform module to provision an [EKS](https://aws.amazon.com/eks/) cluster on AWS.
 
 

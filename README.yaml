@@ -62,6 +62,10 @@ related:
 
 # Short description of this project
 description: |-
+  > **Historical reference fork.** This is `alexvlasov`'s fork of [Cloud Posse's terraform-aws-eks-cluster](https://github.com/cloudposse/terraform-aws-eks-cluster). The module and documentation originate from Cloud Posse and its contributors; this fork is not an independently authored EKS module.
+  >
+  > The documentation below describes the historical version preserved here. For current releases and usage guidance, consult the upstream project.
+
   Terraform module to provision an [EKS](https://aws.amazon.com/eks/) cluster on AWS.
 
 introduction: |-
